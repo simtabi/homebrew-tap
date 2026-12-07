@@ -11,9 +11,10 @@ brew install simtabi/tap/shimkit
 
 ## Casks
 
-- **osaat** — audit and back up installed applications on macOS, Linux and
-  Unix. `brew install --cask simtabi/tap/osaat`
-  ([upstream](https://github.com/simtabi/osaat)).
+None. osaat is not published here: Simtabi's Go tools ship on their GitHub
+release only, and osaat has no release yet. Its cask was removed because it
+named downloads that do not exist
+([upstream](https://github.com/simtabi/osaat)).
 
 authama is not published here while its binary releases are on hold: build it
 from source ([installation](https://github.com/simtabi/authama/blob/main/docs/installation.md)).
